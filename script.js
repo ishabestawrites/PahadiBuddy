@@ -22,7 +22,7 @@ function showSlide() {
 }
 
 if (slides.length > 0) {
-    setInterval(showSlide, 3000);
+    setInterval(showSlide, 8000);
 }
 // ===============================
 // MOBILE MENU
